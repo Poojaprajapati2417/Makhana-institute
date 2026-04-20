@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Brand: green rgb(0,104,56), pink rgb(158,31,99), black #000 */
+@theme {
+  --color-makhana-green: #006838;
+  --color-makhana-green-dark: #004d2a;
+  --color-makhana-pink: #9e1f63;
+  --color-makhana-pink-dark: #63143d;
+  --color-institute-black: #000000;
+  --color-paper: #f7f5f0;
+  --color-mint: #e8f4ec;
+  --color-mint-strong: #c8e6d4;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-paper text-institute-black font-sans antialiased;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@layer utilities {
+  .mi-marquee {
+    animation: marquee 32s linear infinite;
+  }
+}
